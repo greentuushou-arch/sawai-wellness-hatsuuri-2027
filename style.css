@@ -1,5 +1,5 @@
-:root{--red:#bd141c;--deep:#8c0f18;--gold:#dcb255;--pale:#f2d58a;--ivory:#fbf3e0;--beige:#ecdcb6;--ink:#2a1613;
---seigai:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='56' viewBox='0 0 116 56'%3E%3Crect width='116' height='56' fill='%23bd141c'/%3E%3Cg fill='none' stroke='%23e9c978' stroke-opacity='.15' stroke-width='2.4'%3E%3Ccircle cx='58' cy='-22' r='57' fill='%23bd141c'/%3E%3Ccircle cx='58' cy='-22' r='45'/%3E%3Ccircle cx='58' cy='-22' r='33'/%3E%3Ccircle cx='58' cy='-22' r='21'/%3E%3Ccircle cx='58' cy='-22' r='9'/%3E%3Ccircle cx='0' cy='6' r='57' fill='%23bd141c'/%3E%3Ccircle cx='0' cy='6' r='45'/%3E%3Ccircle cx='0' cy='6' r='33'/%3E%3Ccircle cx='0' cy='6' r='21'/%3E%3Ccircle cx='0' cy='6' r='9'/%3E%3Ccircle cx='116' cy='6' r='57' fill='%23bd141c'/%3E%3Ccircle cx='116' cy='6' r='45'/%3E%3Ccircle cx='116' cy='6' r='33'/%3E%3Ccircle cx='116' cy='6' r='21'/%3E%3Ccircle cx='116' cy='6' r='9'/%3E%3Ccircle cx='58' cy='34' r='57' fill='%23bd141c'/%3E%3Ccircle cx='58' cy='34' r='45'/%3E%3Ccircle cx='58' cy='34' r='33'/%3E%3Ccircle cx='58' cy='34' r='21'/%3E%3Ccircle cx='58' cy='34' r='9'/%3E%3Ccircle cx='0' cy='62' r='57' fill='%23bd141c'/%3E%3Ccircle cx='0' cy='62' r='45'/%3E%3Ccircle cx='0' cy='62' r='33'/%3E%3Ccircle cx='0' cy='62' r='21'/%3E%3Ccircle cx='0' cy='62' r='9'/%3E%3Ccircle cx='116' cy='62' r='57' fill='%23bd141c'/%3E%3Ccircle cx='116' cy='62' r='45'/%3E%3Ccircle cx='116' cy='62' r='33'/%3E%3Ccircle cx='116' cy='62' r='21'/%3E%3Ccircle cx='116' cy='62' r='9'/%3E%3Ccircle cx='58' cy='90' r='57' fill='%23bd141c'/%3E%3Ccircle cx='58' cy='90' r='45'/%3E%3Ccircle cx='58' cy='90' r='33'/%3E%3Ccircle cx='58' cy='90' r='21'/%3E%3Ccircle cx='58' cy='90' r='9'/%3E%3Ccircle cx='0' cy='118' r='57' fill='%23bd141c'/%3E%3Ccircle cx='0' cy='118' r='45'/%3E%3Ccircle cx='0' cy='118' r='33'/%3E%3Ccircle cx='0' cy='118' r='21'/%3E%3Ccircle cx='0' cy='118' r='9'/%3E%3Ccircle cx='116' cy='118' r='57' fill='%23bd141c'/%3E%3Ccircle cx='116' cy='118' r='45'/%3E%3Ccircle cx='116' cy='118' r='33'/%3E%3Ccircle cx='116' cy='118' r='21'/%3E%3Ccircle cx='116' cy='118' r='9'/%3E%3C/g%3E%3C/svg%3E");--shippo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23b98a33' stroke-width='1'%3E%3Ccircle cx='28' cy='28' r='28'/%3E%3Ccircle cx='0' cy='0' r='28'/%3E%3Ccircle cx='56' cy='0' r='28'/%3E%3Ccircle cx='0' cy='56' r='28'/%3E%3Ccircle cx='56' cy='56' r='28'/%3E%3C/g%3E%3C/svg%3E");
+:root{--red:#cb4a46;--deep:#1f5b4d;--gold:#e0bd74;--pale:#ffe9b8;--ivory:#fffaf1;--beige:#fdf1e4;--blush:#fbdfd6;--ink:#3b2622;
+
 --gg:linear-gradient(115deg,#f2d99a,#d9b25a 55%,#c39a44);--u:calc(min(100vw,1680px)/1400)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:62px;-webkit-text-size-adjust:100%}
@@ -13,7 +13,7 @@ html:not(.p-wd) .wd:not(.fes),html:not(.p-fes) .fes:not(.wd),html:not(.p-after) 
 .brand{font-weight:700;font-size:23px;letter-spacing:.1em;text-decoration:none}
 
 /* FV */
-.hero{position:relative;overflow:hidden;color:#fff;background:var(--red) var(--seigai) 0 0/116px 56px;border-bottom:4px solid var(--gold)}
+.hero{position:relative;overflow:hidden;color:#fff;background:var(--red) ;border-bottom:4px solid var(--gold)}
 .hero .art img,.hero .sun{position:absolute}
 .hero .sun,.closing .scene::before{border-radius:50%;background:linear-gradient(#f4dc95,#d5a94f)}
 .hero h1{font-weight:700;line-height:1}
@@ -71,7 +71,7 @@ html:not(.p-wd) .wd:not(.fes),html:not(.p-fes) .fes:not(.wd),html:not(.p-after) 
 /* ポイント */
 .point,.inside{background:var(--beige)}
 .point,.inside{position:relative;isolation:isolate}
-.point::before,.inside::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:var(--shippo)}
+.point::before,.inside::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.4;background:var(--ume)}
 .point{padding:58px 20px 52px}
 .phead{position:relative;text-align:center;padding-bottom:28px}
 .phead h2{font-size:42px;line-height:1.4;letter-spacing:.03em}
@@ -107,7 +107,7 @@ html:not(.p-wd) .wd:not(.fes),html:not(.p-fes) .fes:not(.wd),html:not(.p-after) 
 .shead h2{font-size:46px;line-height:1.4;letter-spacing:.05em}.shead p{margin-top:10px;font-size:17px}
 
 /* 福袋 */
-.fuku{position:relative;padding:62px 20px 66px;color:#fff;background:var(--red) var(--seigai) 0 0/116px 56px;border-top:4px solid var(--gold)}
+.fuku{position:relative;padding:62px 20px 66px;color:#fff;background:var(--red) ;border-top:4px solid var(--gold)}
 .ume2{position:absolute;right:0;top:-46px;width:230px;clip-path:inset(0)}
 .card{position:relative;display:grid;grid-template-columns:1.06fr 1fr;gap:40px;align-items:center;padding:44px 40px 40px;background:#fffaf0;color:var(--ink);border:2px solid var(--gold);border-radius:8px}
 .ribbon{position:absolute;left:50%;top:-26px;transform:translateX(-50%);white-space:nowrap;background:var(--gg);font-weight:700;font-size:23px;line-height:1.3;padding:10px 34px;border-radius:4px}
@@ -149,7 +149,7 @@ html:not(.p-wd) .wd:not(.fes),html:not(.p-fes) .fes:not(.wd),html:not(.p-after) 
 .grid .row{margin-top:auto;gap:8px}.grid .btn{min-height:46px;font-size:16px;padding:6px}.grid .fav{width:44px;height:44px}
 
 /* 締め */
-.closing{overflow:hidden;text-align:center;color:#fff;padding:58px 20px 0;background:var(--red) var(--seigai) 0 0/116px 56px;border-top:4px solid var(--gold)}
+.closing{overflow:hidden;text-align:center;color:#fff;padding:58px 20px 0;background:var(--red) ;border-top:4px solid var(--gold)}
 .closing h2{font-size:42px;line-height:1.5;letter-spacing:.05em}
 .closing .btn{width:min(100%,360px);margin:22px auto 0;min-height:64px;font-size:20px}
 .scene{position:relative;max-width:1000px;margin:34px auto 0;height:400px;isolation:isolate}
@@ -211,3 +211,25 @@ footer{padding:20px 16px 92px;flex-direction:column;gap:10px}.brand{font-size:19
 .float a{background:var(--gg);color:var(--ink);font-weight:700;text-decoration:none;border-radius:5px;padding:13px 18px;white-space:nowrap;line-height:1.3}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{transition:none}}
+
+/* ===== やさしい新春の配色：薄紅の市松×初日の出×松の緑 ===== */
+:root{--gg:linear-gradient(115deg,#f8e3b0,#ebca82);
+--ume:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='130'%3E%3Cg fill='%23f7d3c8'%3E%3Cg id='a' transform='translate(36 34)'%3E%3Ccircle cy='-8' r='6.200'/%3E%3Ccircle cx='7.600' cy='-2.500' r='6.200'/%3E%3Ccircle cx='4.700' cy='6.500' r='6.200'/%3E%3Ccircle cx='-4.700' cy='6.500' r='6.200'/%3E%3Ccircle cx='-7.600' cy='-2.500' r='6.200'/%3E%3Ccircle r='3' fill='%23fdf1e4'/%3E%3C/g%3E%3Cuse href='%23a' x='75' y='65'/%3E%3C/g%3E%3C/svg%3E")}
+.hero,.closing{color:var(--ink);background:conic-gradient(#fbdfd6 25%,#fdeae2 0 50%,#fbdfd6 0 75%,#fdeae2 0) 0 0/112px 112px}
+.fuku{background:conic-gradient(#cb4a46 25%,#d15652 0 50%,#cb4a46 0 75%,#d15652 0) 0 0/112px 112px}
+.hero .sun,.closing .scene::before{background:linear-gradient(#ee7f70,#f6ab95)}
+.hero h1 .l1{color:var(--deep)}
+.hero .l2>b,.hero .l3 em{color:var(--red)}
+.free{color:var(--ink);border-color:#e59c8f}.free b{color:var(--red)}
+.fvb{background:var(--deep);color:#fff}.fvb.gold{background:var(--red);color:#fff}
+.closing .btn.gold{background:var(--red);color:#fff}
+.way.main .bar{color:#8f2f2c}.way .bar{background:var(--deep)}
+.way.wonder{background:#fff4dc}.way li:nth-child(-n+3) span{background:#f3cf93}
+.nav{border-bottom-color:var(--gold)}.links a:hover{background:#2d7363}
+.card,.ways,.ins li,.grid li{border-color:#efc9a8}
+.fuku .ribbon{background:#fff0c9}
+@media(max-width:760px){
+.hero .art{background:linear-gradient(#fdeae2,#fbd5c8)}
+.hero .art .sun{display:block;width:72vw;height:72vw;left:20vw;top:18vw}
+.copy{border-top-color:var(--ink);background:var(--ivory)}
+}
