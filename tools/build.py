@@ -60,7 +60,7 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="top"><a class="brand" href="{TOP}" {EX}>澤井珈琲ウエルネス</a><span>2027年 新春初売り</span></header>
@@ -68,8 +68,10 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 <main id="top">
 <section class="hero">
   <div class="art">
+    <canvas class="fx" aria-hidden="true"></canvas>
     <i class="sun"></i>
-    <img class="c1" src="img/fv-cloud1.webp" alt=""><img class="ume" src="img/ume-eda.webp" alt=""><img class="fuji" src="img/fuji-soft.webp" alt="">
+    <svg class="hny" viewBox="0 0 600 600" role="img" aria-label="HAPPY NEW YEAR"><path id="arc" d="M72 300A228 228 0 0 1 528 300" fill="none"/><text><textPath href="#arc" startOffset="50%" text-anchor="middle">HAPPY NEW YEAR</textPath></text></svg>
+    <img class="c1" src="img/fv-cloud1.webp" alt=""><img class="ume" src="img/ume-shiro.webp" alt=""><img class="fuji" src="img/fuji.webp" alt="">
     <img class="lady" src="img/hitsuji.webp" width="1522" height="937" alt="羊の家族がコーヒーを楽しむお正月のイラスト" fetchpriority="high">
     <p class="tate"><span>今年も、コーヒーのある</span><span>健やかな毎日を</span></p>
   </div>
@@ -125,7 +127,7 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 </section>
 
 <section class="fuku" id="fukubukuro">
-  <img class="ume2" src="img/ume-eda.webp" alt="" loading="lazy">
+  <img class="ume2" src="img/ume-shiro.webp" alt="" loading="lazy">
   <div class="in">
     <div class="shead"><h2>ウエルネス福袋 2027</h2><p>コーヒーもお茶も、飴も、消臭マットも。<br>ウエルネスの味と香りを、まるごとひとまとめに。</p></div>
     <div class="card">
@@ -153,7 +155,7 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 </section>
 
 <section class="items" id="items">
-  <img class="ume2" src="img/ume-eda.webp" alt="" loading="lazy">
+  <img class="ume2" src="img/ume-shiro.webp" alt="" loading="lazy">
   <div class="in">
     <div class="shead"><h2>ウエルネスの全商品</h2><p><span class="wd fes">1月3日23:59まで、全品ポイント5倍。</span><span class="after">気になる一杯を、ふだんの暮らしに。</span></p></div>
     <ul class="grid">{items}
@@ -164,7 +166,7 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 <section class="closing">
   <h2>今年も、コーヒーのある<br>健やかな毎日を。</h2>
   <a class="btn gold" href="{FUKU}" {EX}>福袋を購入する</a>
-  <div class="scene"><img class="fj" src="img/fuji-soft.webp" alt="" loading="lazy"><img class="lady" src="img/hitsuji.webp" width="1522" height="937" alt="" loading="lazy"></div>
+  <div class="scene"><img class="fj" src="img/fuji.webp" alt="" loading="lazy"><img class="lady" src="img/hitsuji.webp" width="1522" height="937" alt="" loading="lazy"></div>
 </section>
 </main>
 <footer><a class="brand" href="{TOP}" {EX}>澤井珈琲ウエルネス</a><a class="up" href="#top">ページの先頭へ</a></footer>
@@ -175,6 +177,7 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 if(!('IntersectionObserver' in window)){{f.classList.add('on');return}}
 new IntersectionObserver(function(e){{f.classList.toggle('on',!e[0].isIntersecting)}}).observe(h)}})();
 </script>
+<script src="fx.js?v=6"></script>
 </body>
 </html>
 '''

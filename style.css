@@ -1,4 +1,4 @@
-:root{--red:#c5423d;--deep:#1f5b4d;--gold:#e0bd74;--pale:#ffe9b8;--ivory:#fffaf1;--beige:#fdf1e4;--blush:#fbdfd6;--ink:#3b2622;
+:root{--red:#bd1f24;--deep:#1f5b4d;--gold:#e0bd74;--pale:#ffe9b8;--ivory:#fffaf1;--beige:#fdf1e4;--blush:#fbdfd6;--ink:#3b2622;
 
 --gg:linear-gradient(115deg,#f2d99a,#d9b25a 55%,#c39a44);--u:calc(min(100vw,1680px)/1400)}
 *{box-sizing:border-box}
@@ -254,4 +254,58 @@ footer{padding:20px 16px 92px;flex-direction:column;gap:10px}.brand{font-size:19
 .point .sheep{width:19vw;right:14px}
 .ume2,.items .ume2{width:118px;top:-44px;right:0}
 .scene{height:76vw}.scene .lady{width:90vw;margin-left:-45vw;bottom:3vw}
+}
+
+/* ===== 赤と金の市松（全幅共通） ===== */
+:root{--kin:conic-gradient(#edc878 25%,#f3d592 0 50%,#edc878 0 75%,#f3d592 0) 0 0/112px 112px;
+--aka:conic-gradient(#bd1f24 25%,#c62b2e 0 50%,#bd1f24 0 75%,#c62b2e 0) 0 0/112px 112px}
+.hero{background:var(--aka);color:#fff}
+.hero .sun{background:linear-gradient(#f9e2a4,#e2b457)}
+.hero h1 .l1,.hero .l2>b,.hero .l3 em,.free b{color:#ffe3a0}
+.free{color:#fff;border-color:#ffe3a0}
+.fvb{background:#fff;color:var(--red)}.fvb.gold{background:var(--gg);color:var(--ink)}
+.strip{background:#fff0c9}
+.point,.inside{background:var(--kin)}.point::before,.inside::before{display:none}
+.fuku,.items{background:var(--aka)}
+.items{color:#fff;border-top:4px solid var(--gold)}.items .grid li{color:var(--ink)}
+.closing{position:relative;background:var(--aka);color:#fff}.items+.closing{background:var(--kin);color:var(--ink)}
+.closing .scene::before{background:linear-gradient(#c92f2e,#e2664f)}
+.ways,.card,.ins li,.grid li{border-color:#fff0c9}
+/* HAPPY NEW YEAR と花火 */
+.hero .fx,.closing .fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.closing>h2,.closing>.btn,.closing>.scene{position:relative}
+.hny{position:absolute;overflow:visible}
+.hny text{font:600 49px Jost,sans-serif;letter-spacing:.09em;fill:#ffe9b8}
+@media(min-width:761px){
+.hero .sun{width:calc(396*var(--u));height:calc(396*var(--u));left:calc(50% + 92*var(--u));top:calc(104*var(--u))}
+.hny{width:calc(594*var(--u));height:calc(594*var(--u));left:calc(50% - 7*var(--u));top:calc(5*var(--u))}
+.hero .lady{width:calc(540*var(--u));left:calc(50% + 20*var(--u));bottom:calc(26*var(--u))}
+.hero .c1{display:none}
+}
+@media(max-width:760px){
+:root{--kin:conic-gradient(#edc878 25%,#f3d592 0 50%,#edc878 0 75%,#f3d592 0) 0 0/84px 84px;
+--aka:conic-gradient(#bd1f24 25%,#c62b2e 0 50%,#bd1f24 0 75%,#c62b2e 0) 0 0/84px 84px}
+.hero .art{height:90vw;background:none}
+.tate{color:#fff;font-size:4.7vw;top:3.6vw}.tate span{display:inline}
+.hero .art .sun{width:54vw;height:54vw;left:23vw;top:21.5vw;background:linear-gradient(#f9e2a4,#e2b457)}
+.hny{width:81vw;height:81vw;left:9.5vw;top:8vw}
+.hero .lady{width:75vw;left:12.5vw;bottom:2vw}
+.hero .ume{width:21vw;top:12vw}.hero .c1{display:none}
+.copy{background:none;color:#fff;border-top:0;padding-top:3.4vw}
+
+.way{padding:0 16px 16px}
+.way .bar{margin:0 -16px 12px;padding:6px;font-size:16px}
+.way.main,.way.wonder{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center;text-align:left}
+.way.main .bar,.way.wonder .bar{grid-column:1/-1;text-align:center}
+.way.main .es,.way.wonder .es{align-self:end;font-size:min(4.7vw,22px)}
+.way.main h3,.way.wonder h3{align-self:start;font-size:min(5.7vw,27px)}
+.way.main .huge,.way.wonder .huge{grid-column:2;grid-row:2/4;padding:0;margin:0;gap:5px;font-size:min(9.4vw,44px);line-height:.95}
+.way.main .huge b,.way.wonder .huge b{font-size:2.6em}
+.way.main .when,.way.wonder .when,.way .cond{grid-column:1/-1;text-align:center;margin:9px 0 0}
+.way .cond{margin-top:1px;font-size:14px}
+.way .go{grid-column:1/-1;margin-top:11px;min-height:48px;font-size:16px}
+.way.fest .es{font-size:min(4.7vw,22px)}.way.fest h3{font-size:min(5.7vw,27px)}
+.way.fest ol{padding-top:12px;margin-bottom:0}
+.way li:nth-child(1) span{height:38px}.way li:nth-child(2) span{height:56px}.way li:nth-child(3) span{height:78px}.way li:nth-child(4) span{height:106px}
+.way li b{font-size:30px}.way li:nth-child(4) b{font-size:40px}
 }
