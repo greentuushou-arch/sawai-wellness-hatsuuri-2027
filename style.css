@@ -309,3 +309,14 @@ footer{padding:20px 16px 92px;flex-direction:column;gap:10px}.brand{font-size:19
 .way li:nth-child(1) span{height:38px}.way li:nth-child(2) span{height:56px}.way li:nth-child(3) span{height:78px}.way li:nth-child(4) span{height:106px}
 .way li b{font-size:30px}.way li:nth-child(4) b{font-size:40px}
 }
+
+/* ===== ヘッダー：店舗トップへ戻るボタン ===== */
+.top{padding-top:11px;padding-bottom:11px}
+.home{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px 0 18px;border-radius:5px;background:var(--deep);color:#fff;font-size:18px;font-weight:700;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.home::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(45deg)}
+.home:hover{background:#2d7363}
+@media(max-width:760px){
+.top{display:flex;padding:7px 12px;border-bottom-width:3px}
+.top>span{font-size:14px;letter-spacing:.02em;white-space:nowrap}
+.home{min-height:44px;padding:0 14px 0 12px;gap:7px;font-size:15px;letter-spacing:.02em}
+}

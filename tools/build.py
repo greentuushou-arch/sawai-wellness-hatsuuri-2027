@@ -60,10 +60,10 @@ if(!q)e.forEach(function(x){{var w=x-n;if(w>0&&w<864e5)setTimeout(function(){{lo
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-<header class="top"><a class="brand" href="{TOP}" {EX}>澤井珈琲ウエルネス</a><span>2027年 新春初売り</span></header>
+<header class="top"><a class="home" href="{TOP}" {EX} aria-label="澤井珈琲ウエルネスの店舗トップへ戻る">澤井珈琲ウエルネス</a><span>2027年 新春初売り</span></header>
 
 <main id="top">
 <section class="hero">
